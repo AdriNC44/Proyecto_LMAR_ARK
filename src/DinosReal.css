@@ -11,6 +11,10 @@ table {
     width: 1150px;
 }
 
+label {
+    font-size: 20px;
+}
+
 table td,
 table th {
     border: solid black 2px;
@@ -65,18 +69,19 @@ body {
 
 }
 
+a {
+    text-decoration: none;
+}
+
 div {
     background: linear-gradient(45deg, white, rgb(178, 225, 255), white, rgb(178, 225, 255), white);
     border-radius: 45px;
     width: fit-content;
     padding: 2px;
     margin-bottom: 15px;
-    position: relative;
-    top: -85px;
-    right: -60%;
-
-
-
+    position: absolute;
+    top: 35px;
+    left: 700px;
 
     ul {
         margin-left: -20px;
@@ -111,6 +116,7 @@ div {
     margin: 12px auto;
     object-fit: contain;
     border-radius: 10px;
+    border: solid 2px rgb(0, 93, 109);
 }
 
 .credito-imagen {
@@ -124,13 +130,13 @@ div {
     padding: 15px;
     background-color: rgb(134, 127, 184);
     border-radius: 6px;
-    height: 105px;
+    height: fit-content;
+    width: 1090px;
     position: relative;
-    left: 500px;
+    left: 550px;
     top: 0px;
+
 }
-
-
 
 .busca label {
     display: block;
@@ -158,14 +164,17 @@ div {
     display: none !important;
 }
 
-h1 {
-    font-size: 80px;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+header {
     background-color: rgb(183, 177, 226);
-    font-weight: bolder;
-    border-radius: 6px;
-    margin-top: 10px;
-    width: fit-content;
+    border-radius: 10px;
+    margin-top: -30px;
+    text-align: center;
+
+    h1 {
+        font-size: 80px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-weight: bolder;
+    }
 }
 
 h2 {
